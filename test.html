@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/STYL.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+
+img
+{
+    width: 25vw;  
+  min-width: 50px;
+  max-width: 400px;
+object-fit:contain;
+
+}
+.div
+{
+    display:flex; /* zarovná obrázky v divu na šířku*/
+    flex-wrap: wrap;  /* zarovná obrázky v divu na výšku*/
+    flex-direction: column;
+}
+@media screen 
+{
+    max-width: 400px; /*pomocí @media můžeme nastavit specifické vlastnosti CSS, které se projeví na specifických velikostech obrazovky*/
+}
+.pr
+{
+   float: right;
+}
+.lev
+{
+   float: left;
+}
+
+.pr2
+{
+   
+        display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.lev2
+{
+   
+        display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+</style>
+</head>
+<body>
+    <div>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur dolorem nostrum voluptas possimus nulla recusandae eum iste, delectus cumque reiciendis numquam illum error nemo minus aut. Sint excepturi modi et.</p>
+    <img src="../obrazky/R.jpg" class="lev2">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, incidunt? Quaerat ipsam porro in delectus sequi illo optio inventore reprehenderit. Sapiente impedit quia ipsam voluptatum quos tempore doloribus odit itaque!</p>
+    </div>
+
+    <div class="div">
+        <justify>
+        <img src="../obrazky/zmrd.png" class="pr">
+        <img src="../obrazky/zmrd.png" class="lev">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Corporis autem deleniti provident! Reiciendis quo dolore neque itaque nobis repudiandae, beatae aliquid atque inventore iusto,
+         provident ad laborum expedita in porro! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quasi eum ex est pariatur sunt culpa consectetur perferendis. Alias, atque perferendis.
+          Vitae placeat modi possimus corporis quisquam adipisci temporibus aliquam expedita?</p>
+        
+        </justify>
+    </div>
+
+
+<div class="container">
+    <div class="row">
+
+
+            <div class="col-md-auto">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Corporis autem deleniti provident! Reiciendis quo dolore neque itaque nobis repudiandae, beatae aliquid atque inventore iusto<img src="../obrazky/zmrd.png"  class="pr2"></div>
+        
+            <div class="col-md-auto"> provident ad laborum expedita in porro! Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+             Quasi eum ex est pariatur sunt culpa consectetur perferendis. Alias, atque perferendis. <img src="../obrazky/zmrd.png" class="lev2" ></div>
+
+           
+        
+
+         
+         </div>
+
+</div>
+
+</body>
+</html>
